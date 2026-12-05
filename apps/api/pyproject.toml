@@ -13,9 +13,13 @@ dependencies = [
     "psycopg[binary]==3.3.6",
     "redis==5.2.1",
     "httpx==0.28.1",
-    "pypdf==6.21.2",
+    "pypdf==6.21.4",
     "python-multipart==0.0.32",
     "starlette>=1.4.1",
+    # Transitive security pins. GitHub alerts these even though nothing imports them directly.
+    "certifi==2026.11.20",
+    "mako==1.4.3",
+    "opentelemetry-api==1.46.1",
 ]
 
 [dependency-groups]
